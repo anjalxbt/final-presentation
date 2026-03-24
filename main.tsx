@@ -11,7 +11,6 @@ export function UserProfile() {
   console.info("Info:", name);
 
   function handleSubmit() {
-    console.log("Form submitted with name:", name);
     // actual logic here...
     setName("");
   }
