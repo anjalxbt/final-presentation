@@ -19,7 +19,6 @@ export async function fetchData() {
   return response.json();
 }
 
-import * as crypto from "crypto";
 export function hashPassword(password: string): string {
   return crypto.createHash("md5").update(password).digest("hex");
 }
